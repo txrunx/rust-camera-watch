@@ -1,0 +1,27 @@
+# Everything that changes from one client to the next.
+# Restart the program after editing this file.
+
+[client]
+name = "Your Company"
+tagline = "Client dashboard"
+logo = "branding/logo.svg"     # svg, png, jpg or webp
+utc_offset = "+00:00"          # time zone for dates, like "+05:30"
+
+[colors]
+primary = "#2563eb"            # buttons, links and charts
+sidebar = "#101828"
+
+[server]
+address = "127.0.0.1:8080"     # this computer only
+data_file = "data/app.redb"
+secure_cookies = false         # set to true when served over HTTPS
+
+[apps]
+cams = true                    # network cameras: recordings, and who came by
+
+[cams]
+folder = ""                    # where films and pictures go; empty: next to the data file
+keep_visits = 14               # days
+keep_recordings = 3            # days, for cameras that record all the time
+most_gigabytes = 20            # for all cameras together; the oldest films go first
+is_quick = false               # looks faster, and misses more
